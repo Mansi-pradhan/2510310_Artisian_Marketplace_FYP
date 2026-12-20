@@ -18,3 +18,14 @@ body { min-width: 320px; min-height: 100vh; margin: 0; font-family: 'DM Sans', A
 button, input { font: inherit; }
 button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #ad432e; outline-offset: 3px; }
 ::selection { background: #ead8cd; color: #353831; }
+
+.product-art--mug { background: radial-gradient(ellipse at 52% 53%, #d5c7b3 0 19%, transparent 20%), radial-gradient(ellipse at 65% 53%, transparent 0 10%, #d5c7b3 11% 14%, transparent 15%), linear-gradient(145deg, #e8e1d6, #d9d0c1); }
+.product-art--mug::before { content: ''; position: absolute; left: 35%; top: 24%; width: 29%; height: 50%; border-radius: 12% 12% 30% 30%; background: radial-gradient(circle at 35% 30%, #f0e9dd 0 1px, transparent 2px) 0 0/13px 12px, linear-gradient(110deg, #eee5d8, #c9b9a3); box-shadow: 8px 13px 22px #746b5a33; }
+.product-art--mug::after { content: ''; position: absolute; left: 59%; top: 35%; width: 15%; height: 24%; border: 7px solid #d4c4ae; border-left: 0; border-radius: 0 50% 50% 0; }
+.product-art--tote { background: linear-gradient(145deg, #e9e2d8, #d9d0c3); }
+.product-art--tote::before { content: ''; position: absolute; left: 32%; top: 36%; width: 38%; height: 45%; border-radius: 4px 4px 13px 13px; background: repeating-linear-gradient(0deg, #c4a883 0 5px, #d2ba99 5px 9px, #e2d1b5 9px 12px); box-shadow: 8px 14px 22px #746b5a33; }
+.product-art--tote::after { content: ''; position: absolute; left: 40%; top: 18%; width: 22%; height: 28%; border: 5px solid #bda27e; border-bottom: 0; border-radius: 50% 50% 0 0; }
+.product-art--painting { background: linear-gradient(165deg, #dcd8cc 0 48%, #a9b4a4 49% 62%, #7f9686 63% 100%); }
+.product-art--painting::before { content: ''; position: absolute; left: 17%; right: 17%; top: 15%; bottom: 15%; background: linear-gradient(150deg, transparent 0 47%, #778b7d 48% 64%, transparent 65%), linear-gradient(30deg, transparent 0 39%, #b4bca9 40% 57%, transparent 58%), linear-gradient(#d8d3c4, #c0c6b8); border: 8px solid #b69b76; box-shadow: 8px 14px 22px #534b3b33; }
+.product-art--cushion { background: linear-gradient(145deg, #e8e0d5, #d8d0c4); }
+.product-art--cushion::before { content: ''; position: absolute; left: 27%; top: 24%; width: 46%; height: 53%; border-radius: 8px; background: repeating-linear-gradient(45deg, #b88e7a 0 7px, #d4b5a1 7px 13px, #efe1d2 13px 17px); box-shadow: 8px 14px 22px #746b5a33; }
