@@ -7,10 +7,10 @@ function login({ email, password }) {
   })
 }
 
-function register({ name, email, password }) {
+function register({ name, email, password, role = 'buyer' }) {
   return apiRequest('/api/auth/register', {
     method: 'POST',
-    body: JSON.stringify({ name, email, password, role: 'customer' }),
+    body: JSON.stringify({ name, email, password, role }),
   })
 }
 

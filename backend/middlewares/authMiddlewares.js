@@ -6,7 +6,7 @@ const registerSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100, "Name must be 100 characters or fewer"),
   email: z.string().trim().email("A valid email is required").transform((email) => email.toLowerCase()),
   password: z.string().min(8, "Password must be at least 8 characters").regex(/[A-Z]/, "Password must contain at least one uppercase letter").regex(/[a-z]/, "Password must contain at least one lowercase letter").regex(/[0-9]/, "Password must contain at least one number").regex(/[^A-Za-z0-9]/, "Password must contain at least one special character"),
-  role: z.enum(["customer", "artisan"]).default("customer"),
+  role: z.enum(["buyer", "seller"]).default("buyer"),
 });
 
 const loginSchema = z.object({

@@ -29,3 +29,11 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
 .product-art--painting::before { content: ''; position: absolute; left: 17%; right: 17%; top: 15%; bottom: 15%; background: linear-gradient(150deg, transparent 0 47%, #778b7d 48% 64%, transparent 65%), linear-gradient(30deg, transparent 0 39%, #b4bca9 40% 57%, transparent 58%), linear-gradient(#d8d3c4, #c0c6b8); border: 8px solid #b69b76; box-shadow: 8px 14px 22px #534b3b33; }
 .product-art--cushion { background: linear-gradient(145deg, #e8e0d5, #d8d0c4); }
 .product-art--cushion::before { content: ''; position: absolute; left: 27%; top: 24%; width: 46%; height: 53%; border-radius: 8px; background: repeating-linear-gradient(45deg, #b88e7a 0 7px, #d4b5a1 7px 13px, #efe1d2 13px 17px); box-shadow: 8px 14px 22px #746b5a33; }
+.workshop-art--0 { background: linear-gradient(145deg, #e3dace, #c4ad91); }
+.workshop-art--1 { background: linear-gradient(145deg, #dce4d8, #a6b5a2); }
+.workshop-art--2 { background: linear-gradient(145deg, #eadbd0, #c79b84); }
+.workshop-art::after { content: ''; position: absolute; inset: 24% 36%; border-radius: 50% 50% 38% 38%; background: linear-gradient(135deg, #f1e8db, #b99875); box-shadow: 10px 16px 20px #534b3b25; }
+.form-label { display: block; margin-bottom: 5px; color: #66665f; font-size: 10px; }
+.form-field { display: block; width: 100%; min-height: 38px; border: 1px solid #e8e4dc; border-radius: 4px; background: white; padding: 8px 10px; color: #353831; font-size: 10px; outline: none; }
+.form-field:focus { border-color: #b5a99a; }
+.form-field::placeholder { color: #96938b; }
